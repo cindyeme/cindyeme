@@ -4,7 +4,7 @@
 
 - ⭐️ B.Sc Computer Science — CGPA 4.32 / 5.0
 
-- ⭐️ [Btrust Builder Finalist](https://pathways.btrust.tech/graduates#april-2026))
+- ⭐️ [Btrust Builder Finalist](https://pathways.btrust.tech/graduates#april-2026)
 
 - 📝 I write technical articles on [Medium](https://medium.com/@emereninicynthia) and [Hashnode](https://techtraversex.hashnode.dev/)
 
