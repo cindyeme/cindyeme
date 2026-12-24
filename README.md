@@ -10,6 +10,8 @@
 
 - 😄 Pronouns: **she/her**
 
+- Building [@medalmint](https://medalmint.app), [@callout_studio](https://trycallout.dev)
+
 ### Some blog posts
 - [Useful websites every developer should know](https://medium.com/@emereninicynthia/how-come-you-dont-know-these-websites-as-a-developer-da7f32f65d60)
 - [Generative Engine Optimization Explained](https://techtraversex.hashnode.dev/generative-engine-optimization-explained-learn-geo-vs-seo-for-online-success)
